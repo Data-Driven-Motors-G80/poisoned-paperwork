@@ -12,6 +12,30 @@ CSCI 566: Deep Learning and its Applications, University of Southern California,
 > Advanced Research Computing (CARC): we worked in CARC OnDemand and ran the experiments on
 > CARC's Discovery cluster. This repository is a snapshot of that work.
 
+## Team project and my role
+
+This repository is the result of a five-person research project by
+Prabudhd Krishna Kandpal, Gary Fenton, Saaketh Kanduri, Khalid Ali,
+and Shail Shah. The final experiments, defense, documentation, and
+results reflect the work of the full team.
+
+My primary responsibility was the **Donut attack and evaluation workstream**:
+
+- **Donut baseline and targeted-attack pipeline.** Implemented the original pipeline
+  (commit `fb1b268`, about 2,170 lines): Donut model integration with differentiable
+  preprocessing, the targeted image attack, baseline and attack stage runners with
+  checkpoint/resume support, output normalization, configuration files, and automated tests.
+- **Baseline analysis.** Added the validated baseline-analysis notebook
+  (`notebooks/04_baseline_analysis.ipynb`).
+- **CARC/Slurm tooling.** Built the smoke-testing and validation tools used to run the
+  attack on the cluster.
+- **Full Donut evaluation.** Ran and analyzed Donut on CORD and SROIE at ε = 2, 4, 8, 16,
+  and verified saved-PNG attack success, perturbation limits, GPU gradients, checkpoint
+  restoration, and restart behavior (`reports/donut/`).
+- **Data.** Contributed 12 of the 114 receipt photographs in our collected evaluation set.
+- **Research.** Contributed to the literature review and to interpreting the attack,
+  defense, and contamination findings.
+
 ## The problem
 
 Vision-language models now read receipts and resumes and pass the answer straight into
