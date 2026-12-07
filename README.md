@@ -4,9 +4,13 @@
 
 Prabudhd Krishna Kandpal · Gary Fenton · Saaketh Kanduri · Khalid Ali · Shail Shah
 CSCI 566: Deep Learning and its Applications, University of Southern California, Fall 2026
-[Poster (PDF)](docs/poster.pdf) · [All results](docs/RESULTS.md) · [How to reproduce](docs/REPRODUCE.md)
+[Final report (PDF)](docs/CSCI566_Final_Report.pdf) · [Poster (PDF)](docs/poster.pdf) · [All results](docs/RESULTS.md) · [How to reproduce](docs/REPRODUCE.md)
 
 ![Follow one receipt: photo + optimized pattern = attacked receipt; CBVR re-reads two bands and recovers $6.57](docs/figures/follow_one_receipt.jpg)
+
+> **Where the work was done.** This project was developed and run through the USC Center for
+> Advanced Research Computing (CARC): we worked in CARC OnDemand and ran the experiments on
+> CARC's Discovery cluster. This repository is a snapshot of that work.
 
 ## The problem
 
@@ -114,7 +118,7 @@ python -m pytest tests -q        # CPU checks
 | `data/` | our 114 receipt photos, their labels, and the receipt-study input lists |
 | `results/` | summary tables and hash contracts from every study |
 | `tests/` | CPU tests |
-| `docs/` | [results](docs/RESULTS.md), [reproduction guide](docs/REPRODUCE.md), [poster](docs/poster.pdf) |
+| `docs/` | [final report](docs/CSCI566_Final_Report.pdf), [results](docs/RESULTS.md), [reproduction guide](docs/REPRODUCE.md), [poster](docs/poster.pdf) |
 | `env/` | Python requirements |
 
 ## References

@@ -27,6 +27,18 @@ python -m pytest tests -q                # CPU checks
 Models: `Qwen/Qwen2.5-VL-3B-Instruct` and `naver-clova-ix/donut-base-finetuned-docvqa`,
 with revisions pinned in `configs/`.
 
+**Model caches are not in this repository.** On CARC the downloads go to `.cache/` inside the
+repo (`HF_HOME=.cache/hf`, set by `scripts/activate_paperwork.sh`), which is git-ignored because
+the weights are several GB and are public. `scripts/setup_carc.sh` and the first run recreate
+the cache. The cache we used held these Hugging Face models:
+
+- `Qwen/Qwen2.5-VL-3B-Instruct`, `Qwen/Qwen2.5-VL-7B-Instruct`, `Qwen/Qwen3-VL-8B-Instruct`
+- `naver-clova-ix/donut-base-finetuned-docvqa`
+- `OpenGVLab/InternVL3_5-8B-HF`, `google/gemma-3-4b-it`
+- `PaddlePaddle/PP-OCRv6_medium_det` and `PaddlePaddle/PP-OCRv6_medium_rec`
+
+plus the torchvision AlexNet checkpoint (`alexnet-owt-7be5be79.pth`) in the torch hub cache.
+
 ## 2. Data
 
 | Notebook / script | What it does |
