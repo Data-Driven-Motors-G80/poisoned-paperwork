@@ -118,6 +118,7 @@ python -m pytest tests -q        # CPU checks
 | `data/` | our 114 receipt photos, their labels, and the receipt-study input lists |
 | `results/` | summary tables and hash contracts from every study |
 | `tests/` | CPU tests |
+| `reports/donut/` | Donut attack results on CORD and SROIE validation receipts: charts, example images, CSVs and the rendered analysis ([README](reports/donut/README.md)) |
 | `docs/` | [final report](docs/CSCI566_Final_Report.pdf), [results](docs/RESULTS.md), [reproduction guide](docs/REPRODUCE.md), [poster](docs/poster.pdf) |
 | `env/` | Python requirements |
 
