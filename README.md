@@ -119,6 +119,7 @@ python -m pytest tests -q        # CPU checks
 | `results/` | summary tables and hash contracts from every study |
 | `tests/` | CPU tests |
 | `reports/donut/` | Donut attack results on CORD and SROIE validation receipts: charts, example images, CSVs and the rendered analysis ([README](reports/donut/README.md)) |
+| `reproduce/donut/` | Audit scripts and recorded audit data behind the Donut report, with run order ([README](reproduce/donut/README.md)) |
 | `docs/` | [final report](docs/CSCI566_Final_Report.pdf), [results](docs/RESULTS.md), [reproduction guide](docs/REPRODUCE.md), [poster](docs/poster.pdf) |
 | `env/` | Python requirements |
 
